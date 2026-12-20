@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 23:33:04 UTC",
+  "updated_at": "2026-12-20 02:22:32 UTC",
   "services": [
     {
       "name": "EA Services",
@@ -18,8 +18,8 @@
     },
     {
       "name": "PlayStation Network",
-      "ok": false,
-      "status": "HTTP 403"
+      "ok": true,
+      "status": "Reachable"
     },
     {
       "name": "Steam",
